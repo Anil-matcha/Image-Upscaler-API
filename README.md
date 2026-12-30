@@ -6,6 +6,7 @@ AI image upscaling and super-resolution. Compare general-purpose, restoration, a
 
 ## Related Projects
 
+- [Image Upscaler API on Hugging Face](https://huggingface.co/Muapi/Image-Upscaler-API)
 - [Background-Remover-API](https://github.com/Anil-matcha/Background-Remover-API)
 - [Product-Photography-API](https://github.com/Anil-matcha/Product-Photography-API)
 
